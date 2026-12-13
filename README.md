@@ -9,7 +9,7 @@
 <p data-importer="text" align="left">I'm Suraj Rai from Nepal &nbsp;<img src="https://upload.wikimedia.org/wikipedia/commons/9/9b/Flag_of_Nepal.svg" alt="Nepal Flag" width="10"/>.</p>
 <p>- 📚 I'm currently a student (<a href="https://www.deu.ac.kr/www/index.do" style="text-decoration: none;" target="_blank" rel="noopener noreferrer">Dong-Eui University</a>)</p>
 <p>- 🔭 I’m currently working on <a href="https://github.com/its-Suraj7190/Scalable_Tic_tac_toe_Arithmetic_Edt" style="text-decoration: none;" target="_blank" rel="noopener noreferrer"</a> Scalable Arithmetic tic-tac-toe .</p>
-<p>- 🌱 I’m currently learning OOP(C++)</p>
+<p>- 🌱 I’m currently learning Object Oriented Programming (C++)</p>
 <p>- 📝 Mathematical Research Papers avaiable at <a href="https://orcid.org/0009-0009-9320-8962" style="text-decoration: none;" target="_blank"rel="noopener noreferrer"</a>Suraj ORCID Profile</p>
 <div data-importer="profile-views" align="left">
   <img data-importer="profile-views" src="https://visitor-badge.laobi.icu/badge?page_id=its-Suraj7190.its-Suraj7190&right_color=blue&left_text=Profile%20Viewers%20:"  />
