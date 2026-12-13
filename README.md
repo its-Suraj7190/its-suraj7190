@@ -3,9 +3,7 @@
 <h2 data-importer="text" align="left">👩‍💻  About Me :</h2>
 
 <img data-importer="image" align="right" height="200" border-radius:10px src="https://media3.giphy.com/media/v1.Y2lkPTc5MGI3NjExY3JoaWg0NzJmeGtwaXJqOWFnN3U4cGl4NWkyZzB4NjY0eDF2NmtnZSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/L1R1tvI9svkIWwpVYr/giphy.gif"  />
-
 <br>
-
 <p data-importer="text" align="left">I'm Suraj Rai from Nepal &nbsp;<img src="https://upload.wikimedia.org/wikipedia/commons/9/9b/Flag_of_Nepal.svg" alt="Nepal Flag" width="10"/>.</p>
 <p>- 📚 I'm currently a student (<a href="https://www.deu.ac.kr/www/index.do" style="text-decoration: none;" target="_blank" rel="noopener noreferrer">Dong-Eui University</a>)</p>
 <p>- 🔭 I’m currently working on <a href="https://github.com/its-Suraj7190/Scalable_Tic_tac_toe_Arithmetic_Edt" style="text-decoration: none;" target="_blank" rel="noopener noreferrer"</a> Scalable Arithmetic tic-tac-toe .</p>
